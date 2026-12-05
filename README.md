@@ -4,6 +4,8 @@
 
 你可以召唤最多三名 AI 伙伴。每名伙伴都有自己的装备、背包和生命值，可以跟随、驻守或主动接敌。
 
+相关代码由Codex编写。
+
 **玩法参考**：[MoreAIPlayer 幻影伙伴（tModLoader · Steam 创意工坊）](https://steamcommunity.com/sharedfiles/filedetails/?id=3772048315)。感谢原模组带来的灵感。本项目通过原版客户端补丁实现伙伴功能。
 
 ## 下载与安装
